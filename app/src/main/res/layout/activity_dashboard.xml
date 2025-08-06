@@ -12,7 +12,7 @@
         android:id="@+id/button2"
         android:layout_width="203dp"
         android:layout_height="53dp"
-        android:backgroundTint="#CD9496"
+        android:backgroundTint="#9B1209"
         android:text="+ add customer"
         tools:layout_editor_absoluteX="104dp"
         tools:layout_editor_absoluteY="16dp"
@@ -40,10 +40,253 @@
     <SearchView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="100dp"/>
+        android:layout_marginTop="100dp"
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/list1"
+        android:layout_width="177dp"
+        android:layout_height="400px"
+        android:layout_below="@id/button4"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="22px"
+        android:layout_marginLeft="20dp">
+
+        <TextView
+            android:id="@+id/text1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="50px"
+            android:text="Nama     : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="130px"
+            android:text="Email      : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="210px"
+            android:text="No HP     : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="290px"
+            android:text="Alamat    : "
+            android:textStyle="bold"
+            />
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/sampah"
+            android:layout_marginLeft="140dp"
+            android:layout_marginTop="115dp"
+            />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/list4"
+        android:layout_width="177dp"
+        android:layout_height="400px"
+        android:layout_below="@id/button4"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="22px"
+        android:layout_marginLeft="215dp">
+
+        <TextView
+            android:id="@+id/text20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="50px"
+            android:text="Nama     : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text21"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="130px"
+            android:text="Email      : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text22"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="210px"
+            android:text="No HP     : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text23"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="290px"
+            android:text="Alamat    : "
+            android:textStyle="bold"
+            />
+    </androidx.cardview.widget.CardView>
+
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/list2"
+        android:layout_width="177dp"
+        android:layout_height="400px"
+        android:layout_below="@id/list1"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="22px"
+        android:layout_marginLeft="20dp">
+
+        <TextView
+            android:id="@+id/text5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="50px"
+            android:text="Nama     : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="130px"
+            android:text="Email      : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="210px"
+            android:text="No HP     : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="290px"
+            android:text="Alamat    : "
+            android:textStyle="bold"
+            />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/list"
+        android:layout_width="177dp"
+        android:layout_height="400px"
+        android:layout_below="@id/list1"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="22px"
+        android:layout_marginLeft="20dp">
+
+        <TextView
+            android:id="@+id/text9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="50px"
+            android:text="Nama     : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="130px"
+            android:text="Email      : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/tex11"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="210px"
+            android:text="No HP     : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text12"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="290px"
+            android:text="Alamat    : "
+            android:textStyle="bold"
+            />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/list3"
+        android:layout_width="177dp"
+        android:layout_height="400px"
+        android:layout_below="@id/list2"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="22px"
+        android:layout_marginLeft="20dp">
+
+        <TextView
+            android:id="@+id/text13"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="50px"
+            android:text="Nama     : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text14"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="130px"
+            android:text="Email      : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text15"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="210px"
+            android:text="No HP     : "
+            android:textStyle="bold"
+            />
+        <TextView
+            android:id="@+id/text16"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="290px"
+            android:text="Alamat    : "
+            android:textStyle="bold"
+            />
+    </androidx.cardview.widget.CardView>
+
 
     <TextView
-        android:id="@+id/bar"
+        android:id="@+id/textView3"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="SEARCH"
@@ -51,78 +294,5 @@
         android:layout_marginTop="300px"
         android:layout_centerHorizontal="true"/>
 
-    <CheckBox
-        android:id="@+id/Box1"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Fira safitri"
-        android:layout_below="@+id/bar"
-        android:layout_marginTop="30dp"
-        android:layout_marginLeft="40dp"
-        android:textSize="20dp"
-        android:textStyle="bold"/>
- <CheckBox
-        android:id="@+id/Box2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Rima nurul"
-        android:layout_below="@+id/Box1"
-        android:layout_marginLeft="40dp"
-        android:textSize="20dp"
-        android:textStyle="bold"/>
- <CheckBox
-        android:id="@+id/Box3"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Mutiara aprilia"
-        android:layout_below="@+id/Box2"
-        android:layout_marginLeft="40dp"
-        android:textSize="20dp"
-        android:textStyle="bold"/>
-<CheckBox
-        android:id="@+id/Box4"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Anzani dianda"
-        android:layout_below="@+id/Box3"
-        android:layout_marginLeft="40dp"
-        android:textSize="20dp"
-        android:textStyle="bold"/>
-    <CheckBox
-        android:id="@+id/Box5"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Cantika"
-        android:layout_below="@+id/Box4"
-        android:layout_marginLeft="40dp"
-        android:textSize="20dp"
-        android:textStyle="bold"/>
-     <CheckBox
-        android:id="@+id/Box6"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Azmi"
-        android:layout_below="@+id/Box5"
-        android:layout_marginLeft="40dp"
-        android:textSize="20dp"
-        android:textStyle="bold"/>
-    <CheckBox
-        android:id="@+id/Box7"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Safitri"
-        android:layout_below="@+id/Box6"
-        android:layout_marginLeft="40dp"
-        android:textSize="20dp"
-        android:textStyle="bold"/>
-     <CheckBox
-        android:id="@+id/Box8"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Dianda"
-        android:layout_below="@+id/Box7"
-        android:layout_marginLeft="40dp"
-        android:textSize="20dp"
-        android:textStyle="bold"/>
 
 </RelativeLayout>
