@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".dashboard"
+    android:background="@drawable/img">
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="203dp"
+        android:layout_height="53dp"
+        android:backgroundTint="#CD9496"
+        android:text="+ add customer"
+        tools:layout_editor_absoluteX="104dp"
+        tools:layout_editor_absoluteY="16dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="15px"
+        android:layout_below="@id/textView"/>
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Customer"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"/>
+
+    <Button
+        android:id="@+id/button4"
+        android:layout_width="2000px"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button2"
+        android:layout_marginTop="30px"
+        android:backgroundTint="#CF9597"
+        />
+    <SearchView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"/>
+
+    <TextView
+        android:id="@+id/bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SEARCH"
+        android:textStyle="bold"
+        android:layout_marginTop="300px"
+        android:layout_centerHorizontal="true"/>
+
+    <CheckBox
+        android:id="@+id/Box1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fira safitri"
+        android:layout_below="@+id/bar"
+        android:layout_marginTop="30dp"
+        android:layout_marginLeft="40dp"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+ <CheckBox
+        android:id="@+id/Box2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rima nurul"
+        android:layout_below="@+id/Box1"
+        android:layout_marginLeft="40dp"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+ <CheckBox
+        android:id="@+id/Box3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mutiara aprilia"
+        android:layout_below="@+id/Box2"
+        android:layout_marginLeft="40dp"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+<CheckBox
+        android:id="@+id/Box4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Anzani dianda"
+        android:layout_below="@+id/Box3"
+        android:layout_marginLeft="40dp"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+    <CheckBox
+        android:id="@+id/Box5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cantika"
+        android:layout_below="@+id/Box4"
+        android:layout_marginLeft="40dp"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+     <CheckBox
+        android:id="@+id/Box6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Azmi"
+        android:layout_below="@+id/Box5"
+        android:layout_marginLeft="40dp"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+    <CheckBox
+        android:id="@+id/Box7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Safitri"
+        android:layout_below="@+id/Box6"
+        android:layout_marginLeft="40dp"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+     <CheckBox
+        android:id="@+id/Box8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dianda"
+        android:layout_below="@+id/Box7"
+        android:layout_marginLeft="40dp"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+
+</RelativeLayout>
